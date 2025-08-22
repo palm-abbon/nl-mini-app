@@ -20,7 +20,7 @@
     {
       "binding": "DB",
       "database_name": "mini_app_demo",
-      "database_id": "0e4d9a2d-c06b-4b5d-8129-ad0752b8b5ea",
+      "database_id": "aaf9c8e9-a775-47db-a890-57c54561c612",
       "migrations_dir": "./drizzle",
     },
   ],
